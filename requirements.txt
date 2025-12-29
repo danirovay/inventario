@@ -1,0 +1,9 @@
+flask
+flask-socketio
+eventlet
+pandas
+openpyxl
+reportlab
+netaddr
+wmi
+pywin32
