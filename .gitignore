@@ -1,0 +1,12 @@
+# Ignorar cache do Python
+__pycache__/
+*.pyc
+
+# Ignorar arquivos de inventário
+inventarios/
+
+# Ignorar variáveis de ambiente
+.env
+
+# Ignorar arquivos de log
+*.log

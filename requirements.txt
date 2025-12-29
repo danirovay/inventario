@@ -1,9 +1,6 @@
-flask
-flask-socketio
-eventlet
-pandas
-openpyxl
-reportlab
-netaddr
-wmi
-pywin32
+Flask>=2.0
+Flask-SocketIO>=5.0
+eventlet>=0.30
+openpyxl>=3.0
+netaddr>=0.8
+WMI; sys_platform == 'win32'
